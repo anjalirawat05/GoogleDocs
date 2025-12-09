@@ -15,7 +15,7 @@ function Card({ title, ownerid, docid }) {
   const ownerabout = async () => {
     try {
       const response = await axios.post(
-        `http://localhost:1000/api/user/anyuser`,
+        `import.meta.env.VITE_API_KEY/api/user/anyuser`,
         { user_id: ownerid }
       );
       if (response.status === 200) {
